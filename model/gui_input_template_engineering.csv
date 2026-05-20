@@ -1,0 +1,2 @@
+L(mm),t(mm),h(mm),b(mm),h_b (mm),b_b(mm),Area(mm)2,FS (mm),Py(kN),Fy(Mpa),E(Mpa),KL/rb,a/ri,(KL/rb)m,fcre (Mpa),Pcre (kN),λc_b,fne_b,Pne_b,"f(crl,crd)_s (Mpa)","P(crl,crd)_s","λ(crl,crd)_s",PDSM_s(kN),Lcrl_s,"f(crl,crd)_ms (Mpa)","P(crl,crd)_ms","λ(crl,crd)_ms",PDSM_ms(kN),"P(crl,crd)_b",Lcrl_b,"λ(crl,crd)_b",PDSM_b (kN),Section_Types,Sections_Category,BC,Failure Mode_S,CFM,Failure Mode_b
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown
